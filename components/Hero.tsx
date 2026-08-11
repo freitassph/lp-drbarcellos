@@ -50,6 +50,9 @@ const Hero: React.FC = () => {
                 src="/hero.jpg"
                 alt="Retrato do Dr. Warllon Barcellos"
                 className="w-full h-full object-cover object-top animate-subtle-zoom will-change-transform"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 width="1383"
                 height="2048"
               />
@@ -102,6 +105,9 @@ const Hero: React.FC = () => {
                 src="/hero.jpg"
                 alt="Retrato do Dr. Warllon Barcellos"
                 className="w-full h-full object-cover object-top opacity-100 animate-subtle-zoom will-change-transform"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 width="1383"
                 height="2048"
               />
@@ -120,7 +126,7 @@ const Hero: React.FC = () => {
       </div>
 
       {/* Scroll Indicator */}
-      <div className="hidden xl:flex absolute bottom-10 left-12 flex-row items-center gap-4 transition-opacity duration-500 opacity-40 hover:opacity-100">
+      <div className="hidden xl:flex absolute bottom-10 left-1/2 -translate-x-1/2 flex-row items-center gap-4 transition-opacity duration-500 opacity-40 hover:opacity-100">
         <ArrowDown className="w-4 h-4 text-med-navy animate-bounce" strokeWidth={0.8} />
         <span className="text-[9px] uppercase tracking-[0.3em] text-med-navy">Scroll</span>
       </div>

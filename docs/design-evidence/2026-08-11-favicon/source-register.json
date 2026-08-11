@@ -1,0 +1,58 @@
+{
+  "artifact_id": "lp-barcellos-favicon-2026-08-11",
+  "sources": [
+    {
+      "id": "project-hero",
+      "title": "Retrato principal do projeto",
+      "url": "https://github.com/freitassph/lp-drbarcellos/blob/main/public/hero.jpg",
+      "retrieved_at": "2026-08-11T20:00:00.000Z",
+      "status": "project-approved",
+      "living": false,
+      "owner": "Dr. Warllon Barcellos project",
+      "applies_to": "identity reference and portrait composition"
+    },
+    {
+      "id": "project-code",
+      "title": "Landing page source and visual tokens",
+      "url": "https://github.com/freitassph/lp-drbarcellos/blob/main/index.html",
+      "retrieved_at": "2026-08-11T20:00:00.000Z",
+      "status": "primary",
+      "living": false,
+      "owner": "Freitas.Lab",
+      "applies_to": "palette, metadata integration and runtime exports"
+    },
+    {
+      "id": "deployed-page",
+      "title": "Dr. Warllon Barcellos landing page",
+      "url": "https://drbarcellos.vercel.app/",
+      "retrieved_at": "2026-08-11T20:00:00.000Z",
+      "expires_at": "2026-09-10T20:00:00.000Z",
+      "status": "official",
+      "living": true,
+      "owner": "Dr. Warllon Barcellos project",
+      "applies_to": "current visual direction and publication destination"
+    },
+    {
+      "id": "openai-models",
+      "title": "OpenAI models documentation",
+      "url": "https://platform.openai.com/docs/models",
+      "retrieved_at": "2026-08-11T20:00:00.000Z",
+      "expires_at": "2026-09-10T20:00:00.000Z",
+      "status": "official",
+      "living": true,
+      "owner": "OpenAI",
+      "applies_to": "current image-generation route"
+    },
+    {
+      "id": "openai-policies",
+      "title": "OpenAI terms and policies",
+      "url": "https://openai.com/policies/",
+      "retrieved_at": "2026-08-11T20:00:00.000Z",
+      "expires_at": "2026-09-10T20:00:00.000Z",
+      "status": "official",
+      "living": true,
+      "owner": "OpenAI",
+      "applies_to": "generative-media usage and rights review"
+    }
+  ]
+}

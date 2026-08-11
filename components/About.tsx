@@ -23,6 +23,7 @@ const About: React.FC = () => {
                     alt="Retrato do Dr. Warllon Barcellos"
                     className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-[2s]"
                     loading="lazy"
+                    decoding="async"
                     width="1365"
                     height="2048"
                   />
@@ -42,10 +43,10 @@ const About: React.FC = () => {
               <span className="text-[10px] font-bold uppercase tracking-widest text-med-sage mb-4 block">
                 Sobre o Médico
               </span>
-              <h3 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-none text-white mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-none text-white mb-6">
                 Ciência que ilumina,<br/>
                 <span className="text-med-sage opacity-80 italic">afeto que guia.</span>
-              </h3>
+              </h2>
             </div>
 
             <div className="space-y-6 text-slate-300 font-light text-base md:text-lg leading-relaxed text-justify max-w-2xl">

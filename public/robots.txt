@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /$
+Allow: /?
+Allow: /assets/
+Allow: /favicon/
+Allow: /hero.jpg
+Allow: /sobre.jpg
+Allow: /robots.txt
+Allow: /sitemap.xml
+Disallow: /
+
+Sitemap: https://drbarcellos.vercel.app/sitemap.xml

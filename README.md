@@ -118,7 +118,19 @@ Não há scripts de lint ou testes automatizados no estado atual.
 ├── index.tsx
 ├── package.json
 ├── public/
+│   ├── favicon/
+│   │   ├── apple-touch-icon.png
+│   │   ├── favicon.ico
+│   │   ├── favicon-16x16.png
+│   │   ├── favicon-32x32.png
+│   │   ├── favicon-48x48.png
+│   │   ├── favicon-192x192.png
+│   │   ├── favicon-512x512.png
+│   │   ├── favicon-master.png
+│   │   └── site.webmanifest
 │   ├── hero.jpg
+│   ├── robots.txt
+│   ├── sitemap.xml
 │   └── sobre.jpg
 ├── tsconfig.json
 ├── utils/
@@ -134,6 +146,10 @@ Não há scripts de lint ou testes automatizados no estado atual.
 - `components/CTA.tsx`: modalidades, endereços exibidos e links de contato.
 - `public/hero.jpg`: retrato local usado na hero e nas tags sociais.
 - `public/sobre.jpg`: retrato local usado na seção Sobre.
+- `public/favicon/`: suíte transparente do retrato editorial usada por navegadores, atalhos e dispositivos Apple; os derivados devem ser regenerados a partir de `favicon-master.png`.
+- `public/robots.txt`: permite o rastreamento da home e dos assets necessários, bloqueando outras rotas de conteúdo.
+- `public/sitemap.xml`: informa exclusivamente a URL canônica da página inicial.
+- `vite.config.ts`: usa `appType: 'mpa'` para que rotas inexistentes não recebam a home como fallback HTTP 200.
 - `AGENTS.md`: regras completas para agentes e futuras alterações.
 
 ## Design atual
@@ -147,6 +163,8 @@ A direção visual segue uma estética de luxo silencioso e editorial:
 - Montserrat em corpo e navegação;
 - retratos verticais;
 - espaços amplos e transições lentas.
+
+O favicon traduz essa direção em um retrato editorial recortado do próprio médico, sem fundo, com jaleco off-white e gola navy. A suíte contempla `16`, `32`, `48`, `180`, `192` e `512` px, além de `favicon.ico` e Web App Manifest. A geração, a seleção, o recorte e a procedência estão registrados em `docs/design-evidence/2026-08-11-favicon/`.
 
 Tokens principais definidos em `index.html`:
 
@@ -171,17 +189,24 @@ Os retratos não dependem mais de ImgBB ou `wsrv.nl`: `hero.jpg` e `sobre.jpg` s
 
 ## SEO atual
 
-`index.html` contém:
+A implementação usa `https://drbarcellos.vercel.app/` como única URL canônica e indexável:
 
-- `<title>` e meta description;
-- keywords;
-- Open Graph para compartilhamento;
-- Twitter card;
-- imagem social local em JPEG, servida por `/hero.jpg`;
-- favicon SVG inline;
-- idioma `pt-BR`.
+- `<title>` com 56 caracteres e meta description com 125 caracteres;
+- diretivas `robots` e `googlebot` para indexar e seguir a home, com previews amplos;
+- canonical, `og:url`, `og:site_name` e locale `pt_BR` coerentes com a URL pública;
+- Open Graph e Twitter Card com imagem local e texto alternativo;
+- JSON-LD conservador para `WebSite`, `WebPage` e `ImageObject`;
+- `robots.txt` permitindo a raiz, variações da raiz com query string e assets necessários à renderização;
+- `sitemap.xml` com somente `https://drbarcellos.vercel.app/`;
+- fallback SPA desativado no Vite, fazendo caminhos inexistentes responderem 404;
+- preload e prioridade alta apenas para a imagem principal da primeira dobra;
+- hierarquia de títulos com um único `h1` e títulos de seção em `h2`.
 
-Ainda não existem canonical, `og:url`, JSON-LD, `robots.txt` ou `sitemap.xml`.
+O projeto não usa `meta keywords`, páginas satélite, FAQ schema, avaliações, especialidade, RQE, horários, preços ou outros dados estruturados não comprovados. `robots.txt` controla rastreamento, não protege conteúdo privado e não garante remoção de URLs já conhecidas. A LP não possui conteúdo privado: qualquer recurso futuro dessa natureza deve usar autenticação e autorização reais.
+
+Ainda não há prova versionada de propriedade no Google Search Console, submissão do sitemap, inspeção da URL, indexação pública, métricas de campo ou posição nos resultados. Esses sinais precisam ser verificados após um deploy autorizado; metatags e schema melhoram a clareza técnica, mas não garantem ranking nem rich results.
+
+O status 404 das rotas inexistentes foi comprovado no preview local. O comportamento equivalente no Vercel deve ser reconfirmado após deploy, porque o repositório não possui configuração local do provedor e a infraestrutura pública pode aplicar regras próprias.
 
 ## Conteúdo médico e governança
 
@@ -221,7 +246,7 @@ O WhatsApp é um serviço externo e pode receber dados pessoais ou de saúde dur
 - Não existe suporte a `prefers-reduced-motion`.
 - Há textos auxiliares abaixo de tamanhos confortáveis de leitura.
 - Claims e credenciais não têm evidência versionada no repositório.
-- SEO técnico e limites de privacidade/urgência ainda estão incompletos.
+- Autoria, revisor clínico, data de revisão, Search Console e evidência externa de indexação continuam pendentes.
 
 Esses itens são um inventário do estado atual, não uma autorização para mudanças fora do escopo de uma tarefa.
 

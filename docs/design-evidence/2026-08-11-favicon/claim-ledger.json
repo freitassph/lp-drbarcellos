@@ -1,0 +1,41 @@
+{
+  "artifact_id": "lp-barcellos-favicon-2026-08-11",
+  "claims": [
+    {
+      "id": "authorized-reference",
+      "statement": "The selected portrait derives from the photograph already supplied and used by the project.",
+      "status": "proved",
+      "blocking": true,
+      "source_ids": ["project-hero", "deployed-page"]
+    },
+    {
+      "id": "brand-alignment",
+      "statement": "The editorial portrait, off-white coat and navy collar align with the landing page visual system.",
+      "status": "proved",
+      "blocking": true,
+      "source_ids": ["project-code", "deployed-page"]
+    },
+    {
+      "id": "current-generation-route",
+      "statement": "The asset was generated with the current integrated OpenAI image route and reviewed under current official policy sources.",
+      "status": "proved",
+      "blocking": true,
+      "source_ids": ["openai-models", "openai-policies"]
+    },
+    {
+      "id": "runtime-destination",
+      "statement": "The declared favicon suite is scoped to the canonical Dr. Barcellos landing page.",
+      "status": "proved",
+      "blocking": true,
+      "source_ids": ["project-code", "deployed-page"]
+    },
+    {
+      "id": "cryptographic-credentials",
+      "statement": "Cryptographic content credentials are outside the available tool output for this asset.",
+      "status": "not-applicable",
+      "blocking": false,
+      "source_ids": [],
+      "rationale": "Documentary provenance is provided by prompt lineage, paths, hashes and edit history without claiming signed credentials."
+    }
+  ]
+}

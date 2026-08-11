@@ -1,0 +1,76 @@
+{
+  "artifact_id": "lp-barcellos-favicon-2026-08-11",
+  "assets": [
+    {
+      "path": "candidates/portrait-final-green.png",
+      "sha256": "ac86eed00d22578a0a8fdf360f10a318e5c5b4f3802389fa98941331b91b777f",
+      "bytes": 1364518,
+      "width": 1254,
+      "height": 1254,
+      "format": "png",
+      "license": "project-authorized-commercial-web-use",
+      "rights_owner": "Dr. Warllon Barcellos project",
+      "rights_decision": "project-approved-use",
+      "rights_reference": "rights-provenance.md#project-authorization",
+      "provenance": "generated-reviewed",
+      "color_profile": "sRGB-assumed-no-embedded-profile",
+      "owner": "Freitas.Lab"
+    },
+    {
+      "path": "candidates/portrait-final-transparent.png",
+      "sha256": "1c4da130642b37efef0a3078b1a069ec26a210a239a3a0626c14342df1e5f78c",
+      "bytes": 900583,
+      "width": 1254,
+      "height": 1254,
+      "format": "png",
+      "license": "project-authorized-commercial-web-use",
+      "rights_owner": "Dr. Warllon Barcellos project",
+      "rights_decision": "project-approved-use",
+      "rights_reference": "rights-provenance.md#project-authorization",
+      "provenance": "generated-reviewed",
+      "color_profile": "sRGB-assumed-no-embedded-profile",
+      "owner": "Freitas.Lab"
+    },
+    {
+      "path": "candidates/candidate-contact-sheet.png",
+      "sha256": "032667864551d7fce55c138f5cbf71b456eda5b7ee910c8641987eec321befb4",
+      "bytes": 57248,
+      "width": 840,
+      "height": 600,
+      "format": "png",
+      "license": "project-authorized-review-use",
+      "rights_owner": "Dr. Warllon Barcellos project",
+      "rights_decision": "project-approved-use",
+      "rights_reference": "rights-provenance.md#project-authorization",
+      "provenance": "generated-reviewed",
+      "color_profile": "sRGB-assumed-no-embedded-profile",
+      "owner": "Freitas.Lab"
+    },
+    {
+      "path": "favicon-contrast-sheet.png",
+      "sha256": "a64fc51b1d5343e84dee5d572564c1cf125ce51b9e4e05c8ea1fd2a57d0db074",
+      "bytes": 180947,
+      "width": 900,
+      "height": 420,
+      "format": "png",
+      "license": "project-authorized-review-use",
+      "rights_owner": "Dr. Warllon Barcellos project",
+      "rights_decision": "project-approved-use",
+      "rights_reference": "rights-provenance.md#project-authorization",
+      "provenance": "generated-reviewed",
+      "color_profile": "sRGB-assumed-no-embedded-profile",
+      "owner": "Freitas.Lab"
+    }
+  ],
+  "runtime_exports": [
+    {"path": "public/favicon/favicon-master.png", "sha256": "573433d96a34f18b41f235d95ae5037b341bccd29e30681a37a4f9f989ac089c", "bytes": 561660, "width": 1024, "height": 1024, "format": "png"},
+    {"path": "public/favicon/favicon-512x512.png", "sha256": "d3923f45fcb08342d51c0b4560fd331416627cdc91a2a36c8cdf8c59c0378aee", "bytes": 169308, "width": 512, "height": 512, "format": "png"},
+    {"path": "public/favicon/favicon-192x192.png", "sha256": "e781533395934954039f63d4d8be1bd8af3babdc5231e876d436820f4d6499c4", "bytes": 31446, "width": 192, "height": 192, "format": "png"},
+    {"path": "public/favicon/apple-touch-icon.png", "sha256": "06d17785e50fc198085e3291fd9799a9b37114b174d0d99614aaf96a1b05d166", "bytes": 28202, "width": 180, "height": 180, "format": "png"},
+    {"path": "public/favicon/favicon-48x48.png", "sha256": "ebdfad516809226149ba47e1c0a6442465f57867a4ab00024095dfbb8571c716", "bytes": 3351, "width": 48, "height": 48, "format": "png"},
+    {"path": "public/favicon/favicon-32x32.png", "sha256": "2cc49487f634a2abbfa720be402158e78669d3656d9ce23cb26968589f4d6e1d", "bytes": 1734, "width": 32, "height": 32, "format": "png"},
+    {"path": "public/favicon/favicon-16x16.png", "sha256": "410a65da4bd9c163f5e6b9df4191ebaa7b539878147d1c94573eb65f1ccbeda3", "bytes": 639, "width": 16, "height": 16, "format": "png"},
+    {"path": "public/favicon/favicon.ico", "sha256": "18487b36fed2de0e2d4f325c5bfa17ba10c35397f8293dc92a9b83a5b3e051b3", "bytes": 6100, "width": 48, "height": 48, "format": "ico"},
+    {"path": "public/favicon/site.webmanifest", "sha256": "a53995f0e502e1b20d116a5ffc1f9925936b3bb5c280ad48ef08d86d971d6856", "bytes": 532, "format": "webmanifest"}
+  ]
+}

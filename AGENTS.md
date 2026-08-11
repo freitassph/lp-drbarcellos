@@ -73,7 +73,7 @@ A UI depende do CDN e da configuração inline de `index.html`; não existe depe
 
 | Arquivo | Responsabilidade atual |
 |---|---|
-| `index.html` | Head, SEO social, favicon inline, fontes, Tailwind CDN, tokens, animações, estilos globais e elemento `#root`. |
+| `index.html` | Head, canonical, metadados de indexação/social, JSON-LD, preload da hero, links da suíte de favicon, fontes, Tailwind CDN, tokens, animações, estilos globais e elemento `#root`. |
 | `index.tsx` | Bootstrap do React em `StrictMode`. |
 | `App.tsx` | Ordem das seções, estado do header/menu e observers de scroll/reveal. |
 | `components/Header.tsx` | Header fixo, navegação por âncoras e menu mobile. |
@@ -86,9 +86,12 @@ A UI depende do CDN e da configuração inline de `index.html`; não existe depe
 | `utils/constants.ts` | Números, mensagens e URLs de WhatsApp. |
 | `public/hero.jpg` | Retrato local da hero e imagem social Open Graph/Twitter. |
 | `public/sobre.jpg` | Retrato local da seção Sobre. |
+| `public/favicon/` | Retrato editorial transparente e seus derivados para favicon, Apple Touch, manifest e compatibilidade legada. |
+| `public/robots.txt` | Política de rastreamento restrita à home e aos assets necessários, com referência ao sitemap. |
+| `public/sitemap.xml` | Sitemap de uma única URL, alinhado à canonical pública. |
 | `package.json` | Dependências e scripts disponíveis. |
 | `tsconfig.json` | Contrato TypeScript. |
-| `vite.config.ts` | Configuração mínima do Vite/React. |
+| `vite.config.ts` | Configuração do Vite/React em modo MPA, sem fallback da home para rotas inexistentes. |
 | `README.md` | Documentação operacional e de produto; deve permanecer sincronizada. |
 
 ## Arquitetura da página
@@ -245,17 +248,27 @@ Ao tocar nesses componentes, cubra teclado, foco visível, ordem de foco, `Escap
 
 ## SEO e compartilhamento
 
-`index.html` contém title, description, keywords, Open Graph, Twitter card e favicon inline. A imagem social usa o retrato local `public/hero.jpg`, publicado como `/hero.jpg`.
+`index.html` usa `https://drbarcellos.vercel.app/` como canonical e `og:url`, contém title, description, diretivas de indexação, Open Graph, Twitter Card, suíte de favicon e JSON-LD. A imagem social usa o retrato local `public/hero.jpg`, publicado como `/hero.jpg`.
+
+A arquitetura SEO deve permanecer coerente em quatro superfícies:
+
+1. canonical e `og:url` apontam para `https://drbarcellos.vercel.app/`;
+2. `public/sitemap.xml` contém somente essa URL canônica;
+3. `public/robots.txt` permite a home, suas variações com query string e assets necessários à renderização, bloqueando outras rotas de conteúdo;
+4. o JSON-LD descreve somente `WebSite`, `WebPage` e `ImageObject` com fatos visíveis na própria página.
+
+O projeto usa `appType: 'mpa'` em `vite.config.ts` porque não possui roteador nem páginas internas. Preserve o retorno 404 para caminhos inexistentes; não adicione rewrite global para `index.html` sem criar primeiro uma política explícita de `noindex`, canonicalização e testes de status para cada rota.
+
+Não reintroduza `meta keywords`: o Google Search não usa essa tag. Não adicione páginas satélite, doorway pages, conteúdo repetido por cidade, FAQ schema ou propriedades de rich results apenas para pontuação. `robots.txt` não é mecanismo de privacidade, autenticação, remoção garantida de índice nem canonicalização.
 
 Gaps atuais que não devem ser reportados como resolvidos:
 
-- ausência de canonical e `og:url`;
-- ausência de JSON-LD;
-- ausência de `robots.txt` e `sitemap.xml` no repositório;
-- ausência de autoria/revisor/data de revisão para conteúdo médico;
-- metadata contém claims que não possuem fontes versionadas no projeto;
+- ausência de autoria, revisor humano e data de revisão para conteúdo médico;
+- ausência de comprovação versionada para identidade, CRM, titulações, vínculos e claims;
+- ausência de propriedade, inspeção de URL, submissão do sitemap e métricas no Google Search Console;
+- ausência de prova de indexação, ranking, rich results ou Core Web Vitals de campo após deploy.
 
-Se adicionar schema, use somente fatos visíveis e verificados. Não invente especialidade, RQE, organização, avaliações, horários, preço ou localização.
+Se alterar schema, use somente fatos visíveis e verificados. Não invente `Person`, `Physician`, `MedicalBusiness`, especialidade, RQE, organização, avaliações, horários, preço ou localização. Qualquer expansão da entidade médica exige primeiro registro de identidade e aprovação humana aplicável.
 
 ## Estado de deploy e publicação
 
