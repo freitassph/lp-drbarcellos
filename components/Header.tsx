@@ -55,7 +55,7 @@ const Header: React.FC<HeaderProps> = ({ scrolled, activeSection, mobileMenuOpen
 
   const menuItems = [
     { id: 'metodo', label: 'Metodologia' },
-    { id: 'sobre', label: 'Especialista' },
+    { id: 'sobre', label: 'Sobre' },
     { id: 'agendamento', label: 'Agendamento' },
     { id: 'faq', label: 'Dúvidas' }
   ];
@@ -90,7 +90,7 @@ const Header: React.FC<HeaderProps> = ({ scrolled, activeSection, mobileMenuOpen
               Metodologia
             </a>
             <a href="#sobre" onClick={(e) => handleNavClick(e, 'sobre')} className={navLinkClass('sobre')}>
-              Especialista
+              Sobre
             </a>
             <a href="#agendamento" onClick={(e) => handleNavClick(e, 'agendamento')} className={navLinkClass('agendamento')}>
               Agendar

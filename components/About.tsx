@@ -20,7 +20,7 @@ const About: React.FC = () => {
                 <div className="relative w-full h-full overflow-hidden bg-med-sage/10 transition-all duration-1000 ease-luxury z-10">
                   <img
                     src="/sobre.jpg"
-                    alt="Dr. Warllon Barcellos - PhD"
+                    alt="Retrato do Dr. Warllon Barcellos"
                     className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-[2s]"
                     loading="lazy"
                     width="1365"
@@ -40,7 +40,7 @@ const About: React.FC = () => {
             
             <div className="mb-8 lg:mb-10">
               <span className="text-[10px] font-bold uppercase tracking-widest text-med-sage mb-4 block">
-                O Especialista
+                Sobre o Médico
               </span>
               <h3 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-none text-white mb-6">
                 Ciência que ilumina,<br/>
@@ -58,14 +58,10 @@ const About: React.FC = () => {
             </div>
 
             {/* Credentials - Refined Grid */}
-            <div className="mt-12 lg:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-8 border-t border-white/5 pt-10">
+            <div className="mt-12 lg:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-8 border-t border-white/5 pt-10">
               <div className="group">
                 <span className="block text-3xl font-serif text-white mb-2 group-hover:text-med-sage transition-colors">Doutor</span>
                 <span className="text-[9px] text-slate-400 uppercase tracking-widest leading-relaxed">UENF</span>
-              </div>
-              <div className="group">
-                <span className="block text-2xl font-serif text-white mb-2 group-hover:text-med-sage transition-colors">Pós-Graduado</span>
-                <span className="text-[9px] text-slate-400 uppercase tracking-widest leading-relaxed">Neuropediatria<br/>(IBCMED)</span>
               </div>
               <div className="group">
                 <span className="block text-3xl font-serif text-white mb-2 group-hover:text-med-sage transition-colors">Prof.</span>

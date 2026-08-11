@@ -18,11 +18,11 @@ Este arquivo governa todo o repositório `lp-drbarcellos`. Ele deve ser lido ant
 - Tipo: landing page médica pública, estática e single-page.
 - Idioma atual: português brasileiro (`pt-BR`).
 - Profissional apresentado pela página: Dr. Warllon Barcellos.
-- Área comunicada: neuropediatria, neurodesenvolvimento e atendimento infantil.
+- Área comunicada: saúde e desenvolvimento infantil, sem especialidade médica anunciada.
 - Público inferido pela copy: familiares e responsáveis por crianças que procuram avaliação e acompanhamento.
 - Direção visual declarada: `Silent Luxury`, com linguagem editorial, clínica e acolhedora.
 - Conversão primária real: iniciar contato administrativo pelo WhatsApp.
-- Modalidades exibidas: atendimento online, São José de Ubá/RJ e Miracema/RJ.
+- Modalidades exibidas: teleconsulta, São José de Ubá/RJ e Miracema/RJ.
 
 As informações acima descrevem o que o código publica. Elas não constituem verificação independente de identidade, CRM, RQE, titulação, especialidade, endereço, disponibilidade, segurança de plataforma ou conteúdo clínico.
 
@@ -121,12 +121,13 @@ A página contém publicidade e conteúdo médico. Trate cada afirmação como d
 ### Identidade e credenciais exibidas
 
 - nome `Dr. Warllon Barcellos`;
+- identificação `MÉDICO` no rodapé;
 - CRM-RJ `52.135959-2`;
-- uso de `Neuropediatra`;
-- doutorado/PhD pela UENF;
-- pós-graduação em Neuropediatria pelo IBCMED;
+- doutorado pela UENF;
 - docência universitária;
 - experiência acadêmica descrita como ampla/vasta.
+
+A copy ativa não anuncia especialidade, RQE, foco em TEA/TDAH nem pós-graduação em Neuropediatria. Não reintroduza essas qualificações sem comprovação oficial aplicável, decisão do responsável e exibição exigida pela regulamentação vigente.
 
 Antes de alterar ou reforçar essas informações:
 
@@ -140,15 +141,12 @@ Antes de alterar ou reforçar essas informações:
 
 Entre as afirmações que exigem revisão estão:
 
-- foco em TEA, TDAH e neurodesenvolvimento na meta description/keywords;
-- uso de protocolos internacionais atribuídos à SBNI;
-- avaliação de habilidades cognitivas, motoras e sensoriais;
-- construção de estratégia terapêutica e orientação de família/escola/equipe;
+- avaliação clínica do desenvolvimento considerando aspectos cognitivos, motores, comportamentais, familiares e escolares;
+- orientações à família, escola e equipe multiprofissional com registro em prontuário quando indicado;
 - consulta inicial com duração média de 60 minutos;
 - atendimento exclusivamente particular e emissão de documentos para reembolso;
 - encaminhamento para parceiros de excelência técnica;
-- equivalência de atenção e rigor entre atendimento online e presencial;
-- expressão `Plataforma Digital Segura`;
+- atendimento médico à distância descrito como teleconsulta;
 - endereços, modalidades e disponibilidade de atendimento.
 
 Não transforme linguagem institucional em garantia de diagnóstico, resultado, cura, precisão absoluta, disponibilidade, segurança ou reembolso. Fonte relacionada não basta: ela precisa sustentar a frase exata, no contexto exato.
@@ -158,7 +156,7 @@ Não transforme linguagem institucional em garantia de diagnóstico, resultado, 
 - A LP deve informar e facilitar contato; não deve diagnosticar, prescrever, triar ou substituir consulta.
 - Conteúdo clínico material precisa de fonte, revisor humano competente, data de revisão, limite e gatilho de revalidação.
 - Ambiguidade sobre publicidade médica deve ser encaminhada para decisão humana CFM/CODAME; automação não certifica conformidade.
-- Atendimento online é uma modalidade distinta. WhatsApp não é a consulta nem comprova uma plataforma de telemedicina segura.
+- Teleconsulta é uma modalidade distinta. WhatsApp é apenas o contato inicial e não é a consulta nem comprova provider, segurança ou conformidade da plataforma usada no atendimento.
 - A página atende público ligado a menores. Evite coletar sintomas, diagnósticos ou detalhes da criança no primeiro contato quando não forem necessários.
 - Não solicite urgências pelo WhatsApp. Se for adicionada orientação de emergência, ela deve ser aprovada pelo serviço e testada como fluxo separado.
 - Os retratos do profissional são servidos localmente de `public/`. Antes de publicar novas imagens, registre origem, autorização, direitos de uso, integridade e prazo de licença.
@@ -338,8 +336,8 @@ Estes itens foram observados e devem orientar futuras tarefas; sua existência n
 6. Ausência de reduced-motion.
 7. Textos muito pequenos em metadados visuais.
 8. Claims médicos e de credenciais sem ledger/fontes/revisão versionados.
-9. Ausência de RQE visível ou registro da decisão aplicável.
-10. `Plataforma Digital Segura` sem provider ou prova no repositório.
+9. Ausência de registro oficial versionado para as titulações acadêmicas ainda exibidas.
+10. Modelo e provider da teleconsulta não documentados no repositório.
 11. Ausência de página/aviso de privacidade, limites do WhatsApp e orientação de urgência.
 12. SEO sem canonical, `og:url`, JSON-LD, robots e sitemap.
 13. Estratégia de deploy e vínculo provider/commit não documentados no repositório.

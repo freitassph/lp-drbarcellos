@@ -5,17 +5,17 @@ const Methodology: React.FC = () => {
     {
       num: "01",
       title: "Escuta Ativa & Anamnese",
-      desc: "O diagnóstico começa muito antes do exame físico. Dedicamos tempo para entender a história familiar, o contexto escolar e as nuances do comportamento."
+      desc: "A avaliação começa com uma escuta atenta da história familiar, do contexto escolar e das particularidades do desenvolvimento da criança."
     },
     {
       num: "02",
-      title: "Avaliação Neuropsicomotora",
-      desc: "Aplicação de protocolos internacionais (SBNI) para mapear habilidades cognitivas, motoras e sensoriais, identificando potencialidades e desafios."
+      title: "Avaliação do Desenvolvimento",
+      desc: "Avaliação clínica do desenvolvimento, considerando aspectos cognitivos, motores, comportamentais, familiares e escolares."
     },
     {
       num: "03",
-      title: "Estratégia Terapêutica",
-      desc: "Não entregamos apenas um laudo. Construímos um projeto de intervenção singular, orientando família, escola e equipe multidisciplinar."
+      title: "Orientações e Acompanhamento",
+      desc: "Quando indicado, são fornecidas orientações à família, à escola e à equipe multiprofissional, com registro adequado em prontuário."
     }
   ];
 
@@ -29,8 +29,8 @@ const Methodology: React.FC = () => {
             Nossa Abordagem
           </span>
           <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl text-med-navy leading-tight mb-6">
-            Diagnóstico com precisão, <br/> 
-            <span className="italic text-med-stone/60">condução com afeto.</span>
+            Avaliação cuidadosa, <br/>
+            <span className="italic text-med-stone/60">orientação com clareza e acolhimento.</span>
           </h2>
         </div>
 
@@ -58,12 +58,6 @@ const Methodology: React.FC = () => {
               </p>
             </div>
           ))}
-        </div>
-
-        <div className="mt-16 text-center reveal-on-scroll">
-           <p className="text-[9px] text-med-stone/40 uppercase tracking-widest">
-             * Diretrizes da Sociedade Brasileira de Neurologia Infantil
-           </p>
         </div>
 
       </div>

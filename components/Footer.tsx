@@ -24,11 +24,12 @@ const Footer: React.FC = () => {
           {/* Brand */}
           <div className="space-y-6 max-w-xs">
             <div className="flex flex-col">
-              <span className="font-serif italic text-2xl text-white">Dr. Barcellos</span>
-              <span className="text-[10px] text-slate-400 uppercase tracking-widest mt-2">CRM-RJ 52.135959-2</span>
+              <span className="font-serif italic text-2xl text-white">Dr. Warllon Barcellos</span>
+              <span className="text-[10px] text-slate-400 uppercase tracking-widest mt-2">MÉDICO | CRM-RJ 52-135959-2</span>
             </div>
             <p className="text-slate-400 text-sm font-light leading-relaxed text-justify">
-              Atendimento com rigor científico e olhar humano. Dedicado ao desenvolvimento pleno da infância.
+              Atendimento presencial e por teleconsulta.<br />
+              Conteúdo educativo sobre desenvolvimento infantil.
             </p>
             <a
               href="https://www.instagram.com/dr.barcellos____/"
@@ -54,7 +55,7 @@ const Footer: React.FC = () => {
                     rel="noopener noreferrer"
                     className="hover:text-white transition-colors"
                   >
-                    Online
+                    Teleconsulta
                   </a>
                 </li>
                 <li>
@@ -99,7 +100,7 @@ const Footer: React.FC = () => {
                     onClick={(e) => handleNavClick(e, 'sobre')}
                     className="hover:text-white transition-colors"
                   >
-                    Especialista
+                    Sobre
                   </a>
                 </li>
                 <li>

@@ -27,7 +27,7 @@ const Hero: React.FC = () => {
           <div className="flex items-center gap-4 mb-8 lg:mb-10 xl:mb-12">
             <span className="h-[1px] w-8 lg:w-12 bg-med-navy/30"></span>
             <span className="text-[10px] uppercase tracking-widest-nav text-med-stone font-medium">
-              Neuropediatria & Desenvolvimento
+              Saúde e Desenvolvimento Infantil
             </span>
           </div>
 
@@ -48,7 +48,7 @@ const Hero: React.FC = () => {
                <div className="absolute inset-0 bg-gradient-to-t from-med-navy/20 to-transparent opacity-60 z-20 mix-blend-multiply"></div>
                <img
                 src="/hero.jpg"
-                alt="Dr. Warllon Barcellos - Neuropediatra"
+                alt="Retrato do Dr. Warllon Barcellos"
                 className="w-full h-full object-cover object-top animate-subtle-zoom will-change-transform"
                 width="1383"
                 height="2048"
@@ -100,7 +100,7 @@ const Hero: React.FC = () => {
                
                <img
                 src="/hero.jpg"
-                alt="Dr. Warllon Barcellos - Neuropediatra"
+                alt="Retrato do Dr. Warllon Barcellos"
                 className="w-full h-full object-cover object-top opacity-100 animate-subtle-zoom will-change-transform"
                 width="1383"
                 height="2048"

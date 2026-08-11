@@ -1,6 +1,6 @@
 # Landing Page — Dr. Warllon Barcellos
 
-Landing page médica em React para apresentar a abordagem, a trajetória profissional e os canais de contato do Dr. Warllon Barcellos. A página é uma SPA estática em português brasileiro, com foco em neuropediatria e neurodesenvolvimento.
+Landing page médica em React para apresentar a abordagem, a trajetória profissional e os canais de contato do Dr. Warllon Barcellos. A página é uma SPA estática em português brasileiro, com foco em saúde e desenvolvimento infantil.
 
 > A documentação descreve o que está implementado no repositório. Credenciais, especialidade, claims médicos, endereços, disponibilidade e direitos de imagem precisam de validação pelo responsável antes de publicação.
 
@@ -42,7 +42,7 @@ Modalidades exibidas:
 
 | Modalidade | Destino implementado |
 |---|---|
-| Atendimento online | WhatsApp com mensagem específica para consulta online |
+| Teleconsulta | WhatsApp com mensagem específica para atendimento à distância |
 | São José de Ubá/RJ | WhatsApp com mensagem para atendimento presencial |
 | Miracema/RJ | WhatsApp com mensagem para atendimento presencial |
 
@@ -185,16 +185,16 @@ Ainda não existem canonical, `og:url`, JSON-LD, `robots.txt` ou `sitemap.xml`.
 
 ## Conteúdo médico e governança
 
-A página comunica identidade profissional, CRM, titulações, especialidade, metodologia clínica, telemedicina, duração de consulta, reembolso e outros claims. O repositório não possui hoje fontes versionadas, registro de RQE, ledger de claims, data de revisão clínica ou aprovação regulatória.
+A página comunica identidade profissional, CRM, titulações acadêmicas, abordagem de avaliação, teleconsulta, duração de consulta, reembolso e outros claims. As referências a especialidade, RQE, TEA, TDAH e pós-graduação em Neuropediatria foram removidas da copy e dos metadados ativos por ausência de comprovação versionada. O repositório ainda não possui ledger de claims, data de revisão clínica ou aprovação regulatória.
 
 Antes de publicar ou modificar conteúdo médico:
 
-- verificar identidade, CRM e RQE aplicável;
+- verificar identidade, CRM e eventual RQE antes de anunciar qualquer especialidade;
 - validar titulações e vínculos;
 - associar cada claim material a fonte e revisor humano;
 - revisar publicidade médica e CFM/CODAME;
 - confirmar endereços, contatos e modalidades;
-- confirmar o provider real antes de afirmar “Plataforma Digital Segura”;
+- confirmar o modelo e o provider real da teleconsulta antes de prometer plataforma, segurança ou equivalência com atendimento presencial;
 - manter pedido de contato separado de agendamento confirmado;
 - documentar direitos de uso das imagens.
 
