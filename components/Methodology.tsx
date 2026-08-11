@@ -42,7 +42,6 @@ const Methodology: React.FC = () => {
               className="group relative p-8 lg:p-12 transition-all duration-700 hover:bg-white hover:shadow-elevation-1 reveal-on-scroll"
               style={{ transitionDelay: `${index * 150}ms` }}
             >
-              {/* Number - Changed from Navy to Sage for visual consistency */}
               <div className="mb-8 lg:mb-12 flex justify-between items-start">
                 <span className="font-serif text-4xl lg:text-5xl text-med-sage/30 group-hover:text-med-sage transition-colors duration-500">
                   {step.num}

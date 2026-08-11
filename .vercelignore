@@ -36,8 +36,7 @@ cypress/videos/
 *.keystore
 .vercel/
 
-# Development-only project metadata
-metadata.json
+# Editors and IDEs
 .vscode/
 .idea/
 

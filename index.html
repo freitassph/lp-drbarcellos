@@ -12,24 +12,19 @@
     <meta property="og:description" content="Clareza para acolher. Medicina baseada em evidência e acolhimento." />
     <meta property="og:type" content="website" />
     
-    <!-- Fix: Square Aspect Ratio (1:1) with Top Alignment for perfect WhatsApp previews -->
-    <meta property="og:image" content="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2FjkTDc4yS%2FIMG-4406.avif&w=1200&h=1200&fit=cover&a=top&output=jpg&q=80&v=6" />
-    <meta property="og:image:secure_url" content="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2FjkTDc4yS%2FIMG-4406.avif&w=1200&h=1200&fit=cover&a=top&output=jpg&q=80&v=6" />
+    <!-- Local social image served from public/hero.jpg -->
+    <meta property="og:image" content="https://drbarcellos.vercel.app/hero.jpg" />
+    <meta property="og:image:secure_url" content="https://drbarcellos.vercel.app/hero.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="1200" />
+    <meta property="og:image:width" content="1383" />
+    <meta property="og:image:height" content="2048" />
     <meta property="og:image:alt" content="Dr. Warllon Barcellos - Neuropediatra" />
-
-    <!-- Schema.org for Google+ -->
-    <meta itemprop="name" content="Dr. Warllon Barcellos | Neuropediatria" />
-    <meta itemprop="description" content="Clareza para acolher. Medicina baseada em evidência e acolhimento." />
-    <meta itemprop="image" content="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2FjkTDc4yS%2FIMG-4406.avif&w=1200&h=1200&fit=cover&a=top&output=jpg&q=80&v=6" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Dr. Warllon Barcellos | Neuropediatria" />
     <meta name="twitter:description" content="Clareza para acolher. Medicina baseada em evidência e acolhimento." />
-    <meta name="twitter:image" content="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2FjkTDc4yS%2FIMG-4406.avif&w=1200&h=1200&fit=cover&a=top&output=jpg&q=80&v=6" />
+    <meta name="twitter:image" content="https://drbarcellos.vercel.app/hero.jpg" />
     
     <title>Dr. Warllon Barcellos | Neuropediatria e Neurodesenvolvimento</title>
     
@@ -50,7 +45,6 @@
             colors: {
               'med-navy': '#1B263B',
               'med-sage': '#66847D',
-              'med-sage-light': '#E8EFED',
               'med-offwhite': '#F9F9F9',
               'med-stone': '#8C8C8C',
               'luxury-gold': '#C5A059',
@@ -61,7 +55,6 @@
               'sans': ['Montserrat', 'sans-serif'],
             },
             letterSpacing: {
-              'editorial': '0.05em',
               'widest-nav': '0.2em',
             },
             transitionTimingFunction: {
@@ -75,22 +68,12 @@
               'xs': '375px',
             },
             keyframes: {
-              fadeInUp: {
-                '0%': { opacity: '0', transform: 'translateY(40px)' },
-                '100%': { opacity: '1', transform: 'translateY(0)' },
-              },
-              scaleOut: {
-                '0%': { transform: 'scale(1.1)' },
-                '100%': { transform: 'scale(1)' },
-              },
               subtleZoom: {
                 '0%': { transform: 'scale(1)' },
                 '100%': { transform: 'scale(1.05)' }
               }
             },
             animation: {
-              'fade-up': 'fadeInUp 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards',
-              'scale-slow': 'scaleOut 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards',
               'subtle-zoom': 'subtleZoom 20s ease-in-out infinite alternate',
             }
           }
@@ -163,18 +146,6 @@
         color: #FFFFFF;
       }
     </style>
-  <script type="importmap">
-{
-  "imports": {
-    "react": "https://esm.sh/react@^19.2.3",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2",
-    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
-    "vite": "https://esm.sh/vite@^7.3.1"
-  }
-}
-</script>
 </head>
   <body>
     <div class="noise-layer"></div>

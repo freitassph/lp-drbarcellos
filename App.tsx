@@ -79,7 +79,6 @@ const App: React.FC = () => {
       
       <main>
         <Hero />
-        {/* Increased vertical rhythm between sections for luxurious feel */}
         <Methodology />
         <About />
         <CTA />

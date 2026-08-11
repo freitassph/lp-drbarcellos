@@ -13,7 +13,7 @@ Landing page médica em React para apresentar a abordagem, a trajetória profiss
 - Repositório: `https://github.com/freitassph/lp-drbarcellos`.
 - URL pública real: `https://drbarcellos.vercel.app`.
 - Estado público observado em 2026-08-11: HTTP 200, com título, seções, imagens e links de WhatsApp coerentes com o checkout analisado.
-- Metadata antiga do GitHub: `https://land-page-dr-barcellos.vercel.app`, atualmente com `404 DEPLOYMENT_NOT_FOUND`.
+- Homepage do repositório no GitHub: `https://drbarcellos.vercel.app`.
 - O runtime público foi observado, mas o repositório não contém configuração Vercel que prove sozinho qual commit foi publicado.
 
 ## O que a página entrega
@@ -76,8 +76,6 @@ npm run dev
 
 O Vite exibirá a URL local no terminal, normalmente `http://localhost:5173`.
 
-Não configure `GEMINI_API_KEY`: o código atual não usa Gemini nem qualquer outra chave de API.
-
 ### Build e preview
 
 ```bash
@@ -112,15 +110,16 @@ Não há scripts de lint ou testes automatizados no estado atual.
 │   ├── About.tsx
 │   ├── CTA.tsx
 │   ├── FAQ.tsx
-│   ├── FloatingElements.tsx
 │   ├── Footer.tsx
 │   ├── Header.tsx
 │   ├── Hero.tsx
 │   └── Methodology.tsx
 ├── index.html
 ├── index.tsx
-├── metadata.json
 ├── package.json
+├── public/
+│   ├── hero.jpg
+│   └── sobre.jpg
 ├── tsconfig.json
 ├── utils/
 │   └── constants.ts
@@ -133,7 +132,8 @@ Não há scripts de lint ou testes automatizados no estado atual.
 - `index.html`: concentra SEO, tokens visuais, Tailwind CDN, fontes e CSS global.
 - `utils/constants.ts`: fonte central dos contatos e mensagens de WhatsApp.
 - `components/CTA.tsx`: modalidades, endereços exibidos e links de contato.
-- `components/FloatingElements.tsx`: componente existente, mas não renderizado por `App.tsx`.
+- `public/hero.jpg`: retrato local usado na hero e nas tags sociais.
+- `public/sobre.jpg`: retrato local usado na seção Sobre.
 - `AGENTS.md`: regras completas para agentes e futuras alterações.
 
 ## Design atual
@@ -154,7 +154,6 @@ Tokens principais definidos em `index.html`:
 |---|---|
 | `med-navy` | `#1B263B` |
 | `med-sage` | `#66847D` |
-| `med-sage-light` | `#E8EFED` |
 | `med-offwhite` | `#F9F9F9` |
 | `med-stone` | `#8C8C8C` |
 | `luxury-gold` | `#C5A059` |
@@ -165,12 +164,10 @@ A LP depende dos seguintes serviços de terceiros:
 
 - WhatsApp (`wa.me`) para contato;
 - Instagram para os perfis externos;
-- `i.ibb.co` para os retratos;
-- `wsrv.nl` para a imagem Open Graph quadrada;
 - Google Fonts para tipografia;
 - Tailwind CDN para os estilos utilitários.
 
-As imagens externas e a imagem social responderam com sucesso na verificação local de 2026-08-11. Isso não garante disponibilidade futura nem comprova direitos de uso.
+Os retratos não dependem mais de ImgBB ou `wsrv.nl`: `hero.jpg` e `sobre.jpg` são servidos diretamente de `public/`. A presença local dos arquivos não comprova direitos de uso, que continuam sujeitos à validação do responsável.
 
 ## SEO atual
 
@@ -180,11 +177,11 @@ As imagens externas e a imagem social responderam com sucesso na verificação l
 - keywords;
 - Open Graph para compartilhamento;
 - Twitter card;
-- imagem social 1200×1200;
+- imagem social local em JPEG, servida por `/hero.jpg`;
 - favicon SVG inline;
 - idioma `pt-BR`.
 
-Ainda não existem canonical, `og:url`, JSON-LD, `robots.txt` ou `sitemap.xml`. As tags `itemprop` comentadas como Schema.org não substituem JSON-LD.
+Ainda não existem canonical, `og:url`, JSON-LD, `robots.txt` ou `sitemap.xml`.
 
 ## Conteúdo médico e governança
 
@@ -217,17 +214,13 @@ O WhatsApp é um serviço externo e pode receber dados pessoais ou de saúde dur
 
 ## Limitações conhecidas
 
-- A metadata `homepageUrl` do GitHub está desatualizada e aponta para uma URL indisponível; a URL pública real é `https://drbarcellos.vercel.app`.
 - Não há lockfile, testes, lint ou CI.
 - A instalação npm observada em 2026-08-11 reportou 1 vulnerabilidade moderada e 1 alta; a ausência de lockfile impede uma triagem determinística e nenhuma correção forçada foi aplicada.
 - Tailwind depende do CDN.
-- O import map de `index.html` aponta para versões diferentes das declaradas em `package.json`.
-- O botão flutuante de WhatsApp existe no código, mas não está montado.
 - Menu mobile e FAQ têm gaps de teclado, foco e ARIA documentados em `AGENTS.md`.
 - Não existe suporte a `prefers-reduced-motion`.
 - Há textos auxiliares abaixo de tamanhos confortáveis de leitura.
 - Claims e credenciais não têm evidência versionada no repositório.
-- Imagens críticas dependem de hospedagem externa.
 - SEO técnico e limites de privacidade/urgência ainda estão incompletos.
 
 Esses itens são um inventário do estado atual, não uma autorização para mudanças fora do escopo de uma tarefa.

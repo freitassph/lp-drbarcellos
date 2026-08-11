@@ -18,7 +18,6 @@ const CTA: React.FC = () => {
       id: 'uba',
       type: 'Presencial',
       title: 'São José de Ubá - RJ',
-      description: 'Atendimento clínico especializado no coração de Ubá.',
       address: 'Espaço Mais Saúde',
       addressLine2: 'Av. David Vieira Ney, 502, Centro',
       link: WA_LINK_UBA,
@@ -28,7 +27,6 @@ const CTA: React.FC = () => {
       id: 'miracema',
       type: 'Presencial',
       title: 'Miracema - RJ',
-      description: 'Estrutura completa para avaliação neuropsicomotora.',
       address: 'Consultório Particular',
       addressLine2: 'Rua Miguel Bruno de Martino, 73, Centro',
       link: WA_LINK_MIRACEMA,
@@ -79,16 +77,14 @@ const CTA: React.FC = () => {
               </h3>
 
               <div className="flex-grow">
-                 {loc.address && (
-                   <div className="mb-4">
-                     <p className="text-sm font-semibold text-med-navy/80">{loc.address}</p>
-                     {loc.addressLine2 && (
-                       <p className="text-sm text-med-stone/80 font-light">{loc.addressLine2}</p>
-                     )}
-                   </div>
-                 )}
+                 <div className="mb-4">
+                   <p className="text-sm font-semibold text-med-navy/80">{loc.address}</p>
+                   {loc.addressLine2 && (
+                     <p className="text-sm text-med-stone/80 font-light">{loc.addressLine2}</p>
+                   )}
+                 </div>
                  
-                 {loc.id === 'online' && (
+                 {loc.description && (
                     <p className="text-sm text-med-stone/80 font-light leading-relaxed mb-4">
                       {loc.description}
                     </p>

@@ -60,16 +60,14 @@ Não existe atualmente:
 - formulário ou campo de entrada;
 - analytics, pixel, tag manager ou session replay;
 - cookie próprio, `localStorage` ou `sessionStorage` usado pela aplicação;
-- variável de ambiente ou integração com Gemini;
+- variável de ambiente obrigatória;
 - suíte de testes, lint script ou CI versionada;
 - configuração local de deploy, domínio, `vercel.json` ou workflow GitHub Actions;
 - lockfile versionado.
 
-### Atenção à resolução de dependências
+### Tailwind atual
 
-`package.json` é a fonte de verdade para o build local. O `importmap` de `index.html` referencia React 19, Vite 7 e outras versões hospedadas em `esm.sh`, enquanto o projeto local declara React 18 e Vite 5. No runtime Vite observado, os módulos são empacotados a partir das dependências locais; não trate o import map como versão efetiva sem provar seu uso.
-
-Tailwind está presente como dependência de desenvolvimento, mas a UI atual depende do CDN e da configuração inline de `index.html`; não existe `tailwind.config.*`, arquivo CSS de entrada ou pipeline PostCSS conectado ao app. Migrar do CDN é uma mudança arquitetural e visual, não uma limpeza automática.
+A UI depende do CDN e da configuração inline de `index.html`; não existe dependência Tailwind local, `tailwind.config.*`, arquivo CSS de entrada ou pipeline PostCSS conectado ao app. Migrar do CDN é uma mudança arquitetural e visual, não uma limpeza automática.
 
 ## Mapa de arquivos
 
@@ -85,9 +83,9 @@ Tailwind está presente como dependência de desenvolvimento, mas a UI atual dep
 | `components/CTA.tsx` | Cards das três modalidades e links de contato pelo WhatsApp. |
 | `components/FAQ.tsx` | Accordion com quatro perguntas frequentes. |
 | `components/Footer.tsx` | Marca, CRM exibido, Instagram, contatos e navegação. |
-| `components/FloatingElements.tsx` | Botão flutuante de WhatsApp existente, mas não montado por `App.tsx`. |
 | `utils/constants.ts` | Números, mensagens e URLs de WhatsApp. |
-| `metadata.json` | Metadados descritivos herdados do gerador; não controla o `<head>` do Vite. |
+| `public/hero.jpg` | Retrato local da hero e imagem social Open Graph/Twitter. |
+| `public/sobre.jpg` | Retrato local da seção Sobre. |
 | `package.json` | Dependências e scripts disponíveis. |
 | `tsconfig.json` | Contrato TypeScript. |
 | `vite.config.ts` | Configuração mínima do Vite/React. |
@@ -163,7 +161,7 @@ Não transforme linguagem institucional em garantia de diagnóstico, resultado, 
 - Atendimento online é uma modalidade distinta. WhatsApp não é a consulta nem comprova uma plataforma de telemedicina segura.
 - A página atende público ligado a menores. Evite coletar sintomas, diagnósticos ou detalhes da criança no primeiro contato quando não forem necessários.
 - Não solicite urgências pelo WhatsApp. Se for adicionada orientação de emergência, ela deve ser aprovada pelo serviço e testada como fluxo separado.
-- Imagens do profissional estão em hospedagem externa. Antes de publicar novas imagens, registre origem, autorização, direitos de uso, integridade e prazo de licença.
+- Os retratos do profissional são servidos localmente de `public/`. Antes de publicar novas imagens, registre origem, autorização, direitos de uso, integridade e prazo de licença.
 - Não use imagem de paciente, depoimento, antes/depois ou repost sem análise específica e autorização documentada.
 
 ## Dados, privacidade e terceiros
@@ -174,11 +172,10 @@ Serviços externos atuais:
 
 - `wa.me`: destino de todos os pedidos de contato/agendamento;
 - Instagram: perfis do profissional e da Freitas.Lab;
-- `i.ibb.co`: hospedagem dos dois retratos;
-- `wsrv.nl`: transformação da imagem Open Graph;
 - Google Fonts: fontes remotas;
-- Tailwind CDN: geração de estilos no navegador;
-- `esm.sh`: referências presentes no import map, embora não observadas como recurso efetivo no runtime Vite local.
+- Tailwind CDN: geração de estilos no navegador.
+
+Os dois retratos e a imagem social são assets locais: `/hero.jpg` e `/sobre.jpg`. Eles não dependem de ImgBB nem de proxy de imagem externo.
 
 Qualquer analytics, pixel, CRM, formulário ou intake futuro exige, antes da implementação:
 
@@ -206,7 +203,6 @@ Definidos em `index.html`:
 |---|---|
 | `med-navy` | `#1B263B` |
 | `med-sage` | `#66847D` |
-| `med-sage-light` | `#E8EFED` |
 | `med-offwhite` | `#F9F9F9` |
 | `med-stone` | `#8C8C8C` |
 | `luxury-gold` | `#C5A059` |
@@ -251,7 +247,7 @@ Ao tocar nesses componentes, cubra teclado, foco visível, ordem de foco, `Escap
 
 ## SEO e compartilhamento
 
-`index.html` contém title, description, keywords, Open Graph, Twitter card, favicon inline e tags itemprop. A imagem social usa `wsrv.nl` para gerar JPEG quadrado de 1200×1200 a partir do retrato remoto.
+`index.html` contém title, description, keywords, Open Graph, Twitter card e favicon inline. A imagem social usa o retrato local `public/hero.jpg`, publicado como `/hero.jpg`.
 
 Gaps atuais que não devem ser reportados como resolvidos:
 
@@ -259,17 +255,15 @@ Gaps atuais que não devem ser reportados como resolvidos:
 - ausência de JSON-LD;
 - ausência de `robots.txt` e `sitemap.xml` no repositório;
 - ausência de autoria/revisor/data de revisão para conteúdo médico;
-- dependência de imagem e proxy externos;
 - metadata contém claims que não possuem fontes versionadas no projeto;
-- comentário `Schema.org for Google+` não equivale a dados estruturados JSON-LD.
 
 Se adicionar schema, use somente fatos visíveis e verificados. Não invente especialidade, RQE, organização, avaliações, horários, preço ou localização.
 
 ## Estado de deploy e publicação
 
-A URL pública real informada pelo owner e observada com HTTP 200 em 2026-08-11 é `https://drbarcellos.vercel.app`. O runtime público apresentou o mesmo título, seções, imagens e links de WhatsApp do checkout analisado, sem erros de console ou requisições falhas nos cenários exercitados.
+A URL pública real informada pelo owner e observada com HTTP 200 em 2026-08-11 é `https://drbarcellos.vercel.app`. O runtime público apresentou o mesmo título, seções, imagens e links de WhatsApp do checkout analisado, sem erros de console ou requisições falhas nos cenários exercitados. O campo `homepageUrl` do GitHub também aponta para essa URL.
 
-O campo `homepageUrl` do GitHub ainda aponta para a URL antiga `https://land-page-dr-barcellos.vercel.app`, que respondeu `404 DEPLOYMENT_NOT_FOUND` na mesma data. Trate essa metadata como desatualizada. O repositório não contém configuração Vercel versionada, portanto o vínculo exato entre projeto Vercel e commit não pode ser inferido apenas do checkout.
+O repositório não contém configuração Vercel versionada, portanto o vínculo exato entre projeto Vercel e commit não pode ser inferido apenas do checkout.
 
 - Build local verde não prova deploy.
 - HTTP 200 isolado não provaria a versão correta.
@@ -294,9 +288,8 @@ O campo `homepageUrl` do GitHub ainda aponta para a URL antiga `https://land-pag
 - Centralize números e mensagens de WhatsApp em `utils/constants.ts`.
 - Não duplique identidade, endereço ou contato sem sincronizar todas as ocorrências.
 - Não adicione dependência sem justificar necessidade, versão e impacto no bundle.
-- Não exponha segredos; este projeto não precisa de `GEMINI_API_KEY`.
+- Não exponha segredos; o projeto não usa variáveis de ambiente no estado atual.
 - Não converta pedido de contato em promessa de agendamento.
-- Não reative `FloatingElements` sem revisar sobreposição, z-index, redundância de CTA e acessibilidade.
 
 ### Validação mínima
 
@@ -337,23 +330,19 @@ Use `domcontentloaded` e asserts de UI/rota para browser QA; não dependa de `ne
 
 Estes itens foram observados e devem orientar futuras tarefas; sua existência não amplia o escopo atual:
 
-1. Metadata `homepageUrl` do GitHub desatualizada; a URL antiga retorna `DEPLOYMENT_NOT_FOUND`, enquanto a URL real é `https://drbarcellos.vercel.app`.
-2. Ausência de lockfile e instalação não determinística.
-3. Ausência de testes, lint e CI.
-4. Instalação atual reporta 1 vulnerabilidade moderada e 1 alta, ainda sem triagem determinística.
-5. Tailwind em CDN apesar das dependências locais.
-6. Import map divergente das versões de `package.json`.
-7. `FloatingElements.tsx` não montado e `WA_LINK` geral sem uso no app.
-8. Gaps de teclado/foco/ARIA no menu mobile e FAQ.
-9. Ausência de reduced-motion.
-10. Textos muito pequenos em metadados visuais.
-11. Claims médicos e de credenciais sem ledger/fontes/revisão versionados.
-12. Ausência de RQE visível ou registro da decisão aplicável.
-13. `Plataforma Digital Segura` sem provider ou prova no repositório.
-14. Ausência de página/aviso de privacidade, limites do WhatsApp e orientação de urgência.
-15. SEO sem canonical, `og:url`, JSON-LD, robots e sitemap.
-16. Imagens críticas e OG dependentes de terceiros.
-17. Estratégia de deploy e vínculo provider/commit não documentados no repositório.
+1. Ausência de lockfile e instalação não determinística.
+2. Ausência de testes, lint e CI.
+3. Instalação atual reporta 1 vulnerabilidade moderada e 1 alta, ainda sem triagem determinística.
+4. Tailwind em CDN sem pipeline CSS local.
+5. Gaps de teclado/foco/ARIA no menu mobile e FAQ.
+6. Ausência de reduced-motion.
+7. Textos muito pequenos em metadados visuais.
+8. Claims médicos e de credenciais sem ledger/fontes/revisão versionados.
+9. Ausência de RQE visível ou registro da decisão aplicável.
+10. `Plataforma Digital Segura` sem provider ou prova no repositório.
+11. Ausência de página/aviso de privacidade, limites do WhatsApp e orientação de urgência.
+12. SEO sem canonical, `og:url`, JSON-LD, robots e sitemap.
+13. Estratégia de deploy e vínculo provider/commit não documentados no repositório.
 
 ## Definição de pronto
 

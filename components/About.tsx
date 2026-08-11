@@ -12,7 +12,6 @@ const About: React.FC = () => {
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-24 items-center">
           
           {/* Portrait Column - Image */}
-          {/* Removed specific 'order' classes. DOM order puts Image first, satisfying "Image -> Text" flow on Mobile */}
           <div className="lg:col-span-5 relative reveal-on-scroll">
              <div className="relative aspect-[3.5/5] w-full max-w-sm mx-auto shadow-2xl">
                 {/* Image Frame */}
@@ -20,10 +19,12 @@ const About: React.FC = () => {
                 
                 <div className="relative w-full h-full overflow-hidden bg-med-sage/10 transition-all duration-1000 ease-luxury z-10">
                   <img
-                    src="https://i.ibb.co/N6hp11NP/IMG-4413.avif"
+                    src="/sobre.jpg"
                     alt="Dr. Warllon Barcellos - PhD"
                     className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-[2s]"
                     loading="lazy"
+                    width="1365"
+                    height="2048"
                   />
                   
                   {/* Digital Signature Overlay */}
@@ -35,7 +36,6 @@ const About: React.FC = () => {
           </div>
 
           {/* Biography Column - Text */}
-          {/* Removed specific 'order' classes. Flows naturally after image on mobile */}
           <div className="lg:col-span-7 flex flex-col justify-center lg:pt-8 reveal-on-scroll" style={{ transitionDelay: '200ms' }}>
             
             <div className="mb-8 lg:mb-10">

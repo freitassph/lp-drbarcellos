@@ -1,9 +1,7 @@
 
-export const WA_NUMBER = "5522998019919"; // Ubá / General
+export const WA_NUMBER = "5522998019919"; // São José de Ubá
 export const WA_NUMBER_ONLINE = "5522997490831"; // Online
 export const WA_NUMBER_MIRACEMA = "5522997490831"; // Miracema
-
-export const WA_LINK = `https://wa.me/${WA_NUMBER}?text=Olá,%20equipe%20do%20Dr.%20Barcellos.%20Gostaria%20de%20informações%20gerais.`;
 
 export const WA_LINK_ONLINE = `https://wa.me/${WA_NUMBER_ONLINE}?text=Olá!%20Gostaria%20de%20agendar%20uma%20Consulta%20Online%20com%20o%20Dr.%20Barcellos.`;
 

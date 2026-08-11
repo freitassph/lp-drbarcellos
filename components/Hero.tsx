@@ -21,7 +21,7 @@ const Hero: React.FC = () => {
       
       <div className="max-w-[90rem] mx-auto px-6 lg:px-12 w-full relative z-10 grid lg:grid-cols-12 gap-8 items-center h-full">
         
-        {/* Text Column - More White Space */}
+        {/* Text Column */}
         <div className="lg:col-span-6 flex flex-col justify-center order-1 lg:pl-4 reveal-on-scroll">
           
           <div className="flex items-center gap-4 mb-8 lg:mb-10 xl:mb-12">
@@ -31,7 +31,6 @@ const Hero: React.FC = () => {
             </span>
           </div>
 
-          {/* Typography tuned for Tablet Landscape (lg) vs Desktop (xl) */}
           <h1 className="font-serif text-[3.2rem] sm:text-6xl lg:text-7xl xl:text-[6.5rem] text-med-navy leading-[1.05] tracking-tight mb-8 lg:mb-10 text-balance">
             Clareza para <br />
             <span className="italic font-light text-med-sage relative inline-block">
@@ -41,20 +40,22 @@ const Hero: React.FC = () => {
             </span>
           </h1>
 
-          {/* MOBILE ONLY IMAGE - Sandwich Layout Strategy */}
+          {/* Mobile Image */}
           <div className="block lg:hidden relative w-full max-w-[260px] xs:max-w-[280px] sm:max-w-[320px] mx-auto aspect-[3.8/5] mt-4 mb-10 reveal-on-scroll">
              <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-med-sage/20 rounded-full blur-2xl z-0"></div>
              
              <div className="relative w-full h-full overflow-hidden shadow-elevation-2 z-10">
                <div className="absolute inset-0 bg-gradient-to-t from-med-navy/20 to-transparent opacity-60 z-20 mix-blend-multiply"></div>
                <img
-                src="https://i.ibb.co/jkTDc4yS/IMG-4406.avif"
+                src="/hero.jpg"
                 alt="Dr. Warllon Barcellos - Neuropediatra"
                 className="w-full h-full object-cover object-top animate-subtle-zoom will-change-transform"
+                width="1383"
+                height="2048"
               />
              </div>
 
-             {/* Mobile Badge - Updated Content */}
+             {/* Mobile Badge */}
              <div className="absolute bottom-3 -left-2 xs:bottom-4 xs:-left-4 bg-white p-3 xs:p-4 shadow-elevation-2 z-30 border-t-[2px] border-med-sage/40 max-w-[140px] xs:max-w-[170px]">
                <p className="font-serif italic text-xl xs:text-2xl text-med-navy leading-none mb-1">Doutor</p>
                <div className="text-[7px] xs:text-[8px] uppercase tracking-widest text-med-stone leading-relaxed font-medium">
@@ -85,9 +86,9 @@ const Hero: React.FC = () => {
         </div>
 
         {/* Image Column - Artistic & Editorial (DESKTOP ONLY) */}
-        <div className="hidden lg:flex lg:col-span-6 relative order-2 flex-col items-center lg:items-end h-full reveal-on-scroll" style={{ transitionDelay: '200ms' }}>
+        <div className="hidden lg:flex lg:col-span-6 relative order-2 flex-col items-end h-full reveal-on-scroll" style={{ transitionDelay: '200ms' }}>
           
-          <div className="relative w-full max-w-[340px] md:max-w-md lg:max-w-[440px] aspect-[3.8/5] mt-8 lg:mt-0">
+          <div className="relative w-full max-w-[440px] aspect-[3.8/5] mt-8 lg:mt-0">
             
             {/* Abstract Elements behind image */}
             <div className="absolute top-10 -left-10 w-full h-full border border-med-sage/10 hidden lg:block z-0"></div>
@@ -98,15 +99,15 @@ const Hero: React.FC = () => {
                <div className="absolute inset-0 bg-gradient-to-t from-med-navy/10 to-transparent opacity-60 z-20 mix-blend-multiply"></div>
                
                <img
-                src="https://i.ibb.co/jkTDc4yS/IMG-4406.avif"
+                src="/hero.jpg"
                 alt="Dr. Warllon Barcellos - Neuropediatra"
                 className="w-full h-full object-cover object-top opacity-100 animate-subtle-zoom will-change-transform"
-                width="800"
-                height="1000"
+                width="1383"
+                height="2048"
               />
             </div>
 
-            {/* Floating Badge - Updated Content */}
+            {/* Floating Badge */}
             <div className="absolute bottom-8 -left-6 lg:bottom-8 lg:-left-12 xl:bottom-12 xl:-left-20 bg-white p-8 shadow-elevation-2 z-30 min-w-[240px] border-t-[3px] border-med-sage/40">
               <p className="font-serif italic text-4xl text-med-navy leading-none mb-2">Doutor</p>
               <div className="text-[10px] uppercase tracking-widest text-med-stone leading-relaxed font-medium">
