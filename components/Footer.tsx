@@ -1,3 +1,4 @@
+import { FreitasLabCredit } from './FreitasLabCredit';
 
 import React from 'react';
 import { Instagram } from 'lucide-react';
@@ -129,15 +130,7 @@ const Footer: React.FC = () => {
 
         {/* Copyright */}
         <div className="pt-8 border-t border-white/5 flex flex-col items-center gap-2 text-[10px] text-slate-500 tracking-widest">
-          <p className="uppercase">DESIGNED FOR EXCELLENCE</p>
-          <a 
-            href="https://www.instagram.com/freitas.lab/" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="lowercase hover:text-med-sage transition-colors duration-300"
-          >
-            @freitas.lab
-          </a>
+          <FreitasLabCredit theme="dark" />
         </div>
       </div>
     </footer>
