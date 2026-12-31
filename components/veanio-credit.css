@@ -1,0 +1,111 @@
+/* Assinatura Veanio */
+a.fl-credit {
+  --fl-credit-font: var(--font-body);
+  --ve-ink: #1a1e25;
+  --ve-muted: #505865;
+  --ve-accent: #263de0;
+  --ve-hover: #172bb9;
+  display: inline-flex;
+  position: relative;
+  box-sizing: border-box;
+  align-items: center;
+  gap: 11px;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 2px 9px;
+  border: 0;
+  background: transparent;
+  color: var(--ve-ink);
+  font: 400 14px/1.35 var(--fl-credit-font, system-ui, sans-serif);
+  text-align: left;
+  text-transform: none;
+  text-decoration: none;
+  letter-spacing: normal;
+  transition: color 170ms ease;
+  touch-action: manipulation;
+}
+a.fl-credit[data-theme="dark"] {
+  --ve-ink: #f0f2f5;
+  --ve-muted: #c1c9d5;
+  --ve-accent: #a6afff;
+  --ve-hover: #c2c9ff;
+}
+.fl-credit .fl-credit__logo {
+  width: 27px;
+  height: 27px;
+  flex: 0 0 27px;
+  color: var(--ve-accent);
+  transform: translateY(-1px);
+}
+.fl-credit .fl-credit__copy {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.fl-credit .fl-credit__line {
+  font-size: 14px;
+  line-height: 1.28;
+  font-weight: 560;
+  letter-spacing: -.018em;
+}
+.fl-credit .fl-credit__line strong { font-weight: 720; }
+.fl-credit .fl-credit__separator { padding: 0 2px; font-weight: 400; color: var(--ve-muted); }
+.fl-credit .fl-credit__tagline {
+  color: var(--ve-muted);
+  font-size: 12px;
+  line-height: 1.38;
+  letter-spacing: -.008em;
+}
+.fl-credit .fl-credit__arrow {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+  align-self: flex-start;
+  margin-top: 1px;
+  color: var(--ve-muted);
+  transition: transform 170ms ease, color 170ms ease;
+}
+a.fl-credit::after {
+  content: "";
+  position: absolute;
+  inset-inline: 40px 2px;
+  bottom: 4px;
+  height: 1px;
+  background: var(--ve-hover);
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 170ms ease;
+}
+@media (max-width: 600px) {
+  a.fl-credit { gap: 9px; }
+  .fl-credit .fl-credit__logo { width: 24px; height: 24px; flex-basis: 24px; }
+  .fl-credit .fl-credit__line { font-size: 13px; }
+  .fl-credit .fl-credit__arrow { width: 13px; height: 13px; flex-basis: 13px; }
+  a.fl-credit::after { inset-inline-start: 35px; }
+}
+@media (hover: hover) and (pointer: fine) {
+  a.fl-credit:hover { color: var(--ve-hover); text-decoration: none; }
+  a.fl-credit:hover .fl-credit__arrow { transform: translate(2px, -2px); color: var(--ve-hover); }
+  a.fl-credit:hover::after { transform: scaleX(1); }
+}
+a.fl-credit:focus-visible {
+  outline: 2px solid var(--ve-accent);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+a.fl-credit:focus-visible::after { transform: scaleX(1); }
+@media (prefers-reduced-motion: reduce) {
+  a.fl-credit, .fl-credit .fl-credit__arrow, a.fl-credit::after { transition: none !important; }
+  a.fl-credit:hover .fl-credit__arrow { transform: none; }
+}
+@media (forced-colors: active) {
+  a.fl-credit, a.fl-credit:is(:hover, :focus-visible), a.fl-credit .fl-credit__tagline,
+  a.fl-credit .fl-credit__arrow, a.fl-credit .fl-credit__separator,
+  a.fl-credit .fl-credit__logo { color: LinkText; }
+  a.fl-credit:focus-visible { outline-color: Highlight; }
+  a.fl-credit::after { background: LinkText; }
+}

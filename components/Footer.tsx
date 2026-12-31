@@ -1,4 +1,4 @@
-import { FreitasLabCredit } from './FreitasLabCredit';
+import { VeanioCredit } from './VeanioCredit';
 
 import React from 'react';
 import { Instagram } from 'lucide-react';
@@ -130,7 +130,7 @@ const Footer: React.FC = () => {
 
         {/* Copyright */}
         <div className="pt-8 border-t border-white/5 flex flex-col items-center gap-2 text-[10px] text-slate-500 tracking-widest">
-          <FreitasLabCredit theme="dark" />
+          <VeanioCredit theme="dark" />
         </div>
       </div>
     </footer>
